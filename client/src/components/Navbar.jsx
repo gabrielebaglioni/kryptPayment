@@ -20,7 +20,7 @@ const Navbar = () => {
         {["Market", "Exchange", "Tutorials", "Wallets"].map((item, index) => (
           <NavBarItem key={item + index} title={item} />
         ))}
-        <li className="bg-[#2952e3] py-2 px-7 mx-4 rounded-full cursor-pointer hover:bg-[#2546bd]">
+        <li className="bg-white/20 backdrop-blur-md py-2 px-7 mx-4 rounded-full cursor-pointer hover:bg-white/30 border border-white/30 text-white font-semibold transition-all duration-300 shadow-lg hover:shadow-xl hover:scale-105">
           Login
         </li>
       </ul>
